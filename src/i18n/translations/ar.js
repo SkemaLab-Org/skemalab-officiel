@@ -24,6 +24,7 @@ export const ar = {
 		{ href: "/expertise/cooperatives", label: "خبراتنا", items: [
 			{ href: "/expertise/education", label: "التكوين والتوظيف" },
 			{ href: "/expertise/cooperatives", label: "حلول التعاونيات" },
+			{ href: "/expertise/agritech", label: "التقنيات الزراعية · HerdX" },
 			// { href: "/expertise/dental", label: "رعاية الأسنان" },
 		] },
 		// { href: "/#projets", label: "المشاريع" },

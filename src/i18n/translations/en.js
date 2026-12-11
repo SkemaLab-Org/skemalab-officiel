@@ -24,6 +24,7 @@ export const en = {
 		{ href: "/expertise/cooperatives", label: "Our expertise", items: [
 			{ href: "/expertise/education", label: "Training & Employability" },
 			{ href: "/expertise/cooperatives", label: "Cooperative Solutions" },
+			{ href: "/expertise/agritech", label: "AgriTech · HerdX" },
 			// { href: "/expertise/dental", label: "Dental care" },
 		] },
 		// { href: "/#projets", label: "Projects" },

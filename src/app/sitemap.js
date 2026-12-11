@@ -37,7 +37,7 @@ export default async function sitemap() {
         `${ baseUrl }/opengraph-image`,
       ],
     },
-    ...[ "cooperatives", "education", "dental" ].map( ( sector ) => ( {
+    ...[ "cooperatives", "education", "dental", "agritech" ].map( ( sector ) => ( {
       url: `${ baseUrl }/expertise/${ sector }`,
       changeFrequency: "monthly",
       priority: 0.7,
