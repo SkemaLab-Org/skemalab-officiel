@@ -1,8 +1,8 @@
 import AgritechHerdXPage from "@/components/expertise/AgritechHerdXPage";
 
 export const metadata = {
-	title: "HerdX | ERP d’élevage AgriTech – Skemalab",
-	description: "Découvrez HerdX, un ERP d’élevage pensé pour le terrain : suivi unifié de l’exploitation, application mobile et intelligence artificielle au service de décisions mieux éclairées.",
+	title: "AgriTech · Solutions numériques agricoles | Skemalab",
+	description: "SkemaLab accompagne l’innovation AgriTech pour les fermes, les élevages et les filières agricoles avec des solutions numériques pensées pour le terrain. Découvrez HerdX, notre solution pour l’élevage.",
 	alternates: { canonical: "/expertise/agritech" },
 };
 

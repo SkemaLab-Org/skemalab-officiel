@@ -21,12 +21,14 @@ export const fr = {
 
 	nav: [
 		{ href: "/#services", label: "Services" },
-		{ href: "/expertise/cooperatives", label: "Nos expertises", items: [
-			{ href: "/expertise/education", label: "Formation & Employabilité" },
-			{ href: "/expertise/cooperatives", label: "Solutions Coopératives" },
-			{ href: "/expertise/agritech", label: "AgriTech · HerdX" },
-			// { href: "/expertise/dental", label: "Soins dentaires" },
-		] },
+		{
+			href: "/expertise/cooperatives", label: "Nos expertises", items: [
+				{ href: "/expertise/education", label: "Formation & Employabilité" },
+				{ href: "/expertise/cooperatives", label: "Solutions Coopératives" },
+				{ href: "/expertise/agritech", label: "AgriTech" },
+				// { href: "/expertise/dental", label: "Soins dentaires" },
+			]
+		},
 		// { href: "/#projets", label: "Projets" },
 		{ href: "/#agence", label: "Le studio" },
 		{ href: "/our-story", label: "Notre histoire" },
@@ -641,8 +643,8 @@ export const fr = {
 					{ title: "Production et qualité", body: "Ordres de fabrication, matières, contrôle qualité et traçabilité doivent rester lisibles tous les jours, pas seulement en fin d'exercice." },
 					{ title: "Répartition des résultats", body: "Parts, retenues, acomptes et versements : la confiance repose sur une règle appliquée de façon identique pour tous." },
 				],
-				capabilities: ["Gestion des membres", "Adhésions & parts sociales", "Planification de production", "Suivi des ateliers", "Contrôle qualité", "Répartition des excédents", "Tableaux de bord", "Rapports & exports"],
-				outcomes: ["Vision claire de la production", "Répartition équitable et vérifiable", "Traçabilité des opérations", "Moins de litiges et de ressaisies", "Décisions appuyées sur des données", "Gain de temps administratif"],
+				capabilities: [ "Gestion des membres", "Adhésions & parts sociales", "Planification de production", "Suivi des ateliers", "Contrôle qualité", "Répartition des excédents", "Tableaux de bord", "Rapports & exports" ],
+				outcomes: [ "Vision claire de la production", "Répartition équitable et vérifiable", "Traçabilité des opérations", "Moins de litiges et de ressaisies", "Décisions appuyées sur des données", "Gain de temps administratif" ],
 				cta: "Parler de votre coopérative",
 			},
 			{
@@ -660,8 +662,8 @@ export const fr = {
 					{ title: "Emplois du temps et absences", body: "Salles, enseignants et groupes s'ajustent en continu, sans perdre le fil des heures effectuées." },
 					{ title: "Communication avec les familles", body: "Parents, enseignants et administration ont besoin d'une information fiable, au bon moment et au bon endroit." },
 				],
-				capabilities: ["Gestion des inscriptions", "Dossiers élèves", "Emplois du temps", "Suivi des notes", "Absences & présences (QR/géo)", "Communication parents", "Portails élèves", "Rapports pédagogiques", "Création de cours modulaire", "Contenus vidéo/texte/quiz", "Suivi progression granulaire", "Certification automatisée", "Gamification (badges, défis, classements)", "Assistant IA pédagogique"],
-				outcomes: ["Rentrées plus sereines", "Moins de documents perdus", "Suivi pédagogique partagé", "Communication fluide avec les familles", "Décisions fondées sur les résultats", "Charge administrative réduite", "Engagement élève accru par la gamification", "Gain de temps enseignant via l'IA", "Taux de complétion améliorés", "Certificats vérifiables instantanément"],
+				capabilities: [ "Gestion des inscriptions", "Dossiers élèves", "Emplois du temps", "Suivi des notes", "Absences & présences (QR/géo)", "Communication parents", "Portails élèves", "Rapports pédagogiques", "Création de cours modulaire", "Contenus vidéo/texte/quiz", "Suivi progression granulaire", "Certification automatisée", "Gamification (badges, défis, classements)", "Assistant IA pédagogique" ],
+				outcomes: [ "Rentrées plus sereines", "Moins de documents perdus", "Suivi pédagogique partagé", "Communication fluide avec les familles", "Décisions fondées sur les résultats", "Charge administrative réduite", "Engagement élève accru par la gamification", "Gain de temps enseignant via l'IA", "Taux de complétion améliorés", "Certificats vérifiables instantanément" ],
 				cta: "Parler de votre établissement",
 			},
 			{
@@ -679,8 +681,8 @@ export const fr = {
 					{ title: "Dossiers patients", body: "Historique, radios, plans de traitement et consentements doivent être accessibles en quelques secondes, sans risque d'erreur." },
 					{ title: "Facturation et mutuelles", body: "Devis, feuilles de soins et remboursements demandent de la rigueur et beaucoup de temps administratif." },
 				],
-				capabilities: ["Prise de rendez-vous", "Rappels automatiques", "Dossiers patients", "Plan de traitement", "Radios & documents", "Devis & facturation", "Suivi des règlements", "Tableau de bord"],
-				outcomes: ["Moins de rendez-vous manqués", "Dossiers centralisés et sécurisés", "Facturation plus rapide", "Moins de relances", "Temps médical préservé", "Vision claire de l'activité"],
+				capabilities: [ "Prise de rendez-vous", "Rappels automatiques", "Dossiers patients", "Plan de traitement", "Radios & documents", "Devis & facturation", "Suivi des règlements", "Tableau de bord" ],
+				outcomes: [ "Moins de rendez-vous manqués", "Dossiers centralisés et sécurisés", "Facturation plus rapide", "Moins de relances", "Temps médical préservé", "Vision claire de l'activité" ],
 				cta: "Parler de votre cabinet",
 			},
 		],

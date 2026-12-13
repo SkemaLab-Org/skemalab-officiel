@@ -21,12 +21,14 @@ export const en = {
 
 	nav: [
 		{ href: "/#services", label: "Services" },
-		{ href: "/expertise/cooperatives", label: "Our expertise", items: [
-			{ href: "/expertise/education", label: "Training & Employability" },
-			{ href: "/expertise/cooperatives", label: "Cooperative Solutions" },
-			{ href: "/expertise/agritech", label: "AgriTech · HerdX" },
-			// { href: "/expertise/dental", label: "Dental care" },
-		] },
+		{
+			href: "/expertise/cooperatives", label: "Our expertise", items: [
+				{ href: "/expertise/education", label: "Training & Employability" },
+				{ href: "/expertise/cooperatives", label: "Cooperative Solutions" },
+				{ href: "/expertise/agritech", label: "AgriTech" },
+				// { href: "/expertise/dental", label: "Dental care" },
+			]
+		},
 		// { href: "/#projets", label: "Projects" },
 		{ href: "/#agence", label: "Studio" },
 		{ href: "/our-story", label: "Our story" },
@@ -638,8 +640,8 @@ export const en = {
 					{ title: "Production and quality", body: "Work orders, materials, quality control, and traceability must stay readable every day, not only at year-end." },
 					{ title: "Distribution of results", body: "Shares, withholdings, advances, and payouts: trust rests on a rule applied identically to everyone." },
 				],
-				capabilities: ["Member management", "Memberships & shares", "Production planning", "Workshop tracking", "Quality control", "Surplus distribution", "Dashboards", "Reports & exports"],
-				outcomes: ["Clear view of production", "Fair, verifiable distribution", "Operational traceability", "Fewer disputes and re-entries", "Data-backed decisions", "Administrative time saved"],
+				capabilities: [ "Member management", "Memberships & shares", "Production planning", "Workshop tracking", "Quality control", "Surplus distribution", "Dashboards", "Reports & exports" ],
+				outcomes: [ "Clear view of production", "Fair, verifiable distribution", "Operational traceability", "Fewer disputes and re-entries", "Data-backed decisions", "Administrative time saved" ],
 				cta: "Talk about your cooperative",
 			},
 			{
@@ -657,8 +659,8 @@ export const en = {
 					{ title: "Schedules and absences", body: "Rooms, teachers, and groups shift constantly without losing track of hours taught." },
 					{ title: "Communication with families", body: "Parents, teachers, and administration need reliable information, at the right time and in the right place." },
 				],
-				capabilities: ["Enrollment management", "Student records", "Schedules", "Grade tracking", "Attendance tracking (QR/geo)", "Parent communication", "Student portals", "Pedagogical reports", "Modular course creation", "Video/text/quiz content", "Granular progress tracking", "Automated certification", "Gamification (badges, challenges, leaderboards)", "Pedagogical AI assistant"],
-				outcomes: ["Calmer back-to-school periods", "Fewer lost documents", "Shared pedagogical tracking", "Smooth communication with families", "Decisions grounded in results", "Reduced administrative load", "Higher student engagement via gamification", "Teacher time saved via AI", "Improved completion rates", "Instantly verifiable certificates"],
+				capabilities: [ "Enrollment management", "Student records", "Schedules", "Grade tracking", "Attendance tracking (QR/geo)", "Parent communication", "Student portals", "Pedagogical reports", "Modular course creation", "Video/text/quiz content", "Granular progress tracking", "Automated certification", "Gamification (badges, challenges, leaderboards)", "Pedagogical AI assistant" ],
+				outcomes: [ "Calmer back-to-school periods", "Fewer lost documents", "Shared pedagogical tracking", "Smooth communication with families", "Decisions grounded in results", "Reduced administrative load", "Higher student engagement via gamification", "Teacher time saved via AI", "Improved completion rates", "Instantly verifiable certificates" ],
 				cta: "Talk about your institution",
 			},
 			{
@@ -676,8 +678,8 @@ export const en = {
 					{ title: "Patient records", body: "History, X-rays, treatment plans, and consents must be available in seconds, without risk of error." },
 					{ title: "Billing and insurance", body: "Quotes, claim forms, and reimbursements demand rigor and a great deal of administrative time." },
 				],
-				capabilities: ["Appointment booking", "Automatic reminders", "Patient records", "Treatment plans", "X-rays & documents", "Quotes & billing", "Payment tracking", "Dashboard"],
-				outcomes: ["Fewer missed appointments", "Centralized, secure records", "Faster billing", "Fewer follow-up calls", "Clinical time preserved", "Clear view of the practice"],
+				capabilities: [ "Appointment booking", "Automatic reminders", "Patient records", "Treatment plans", "X-rays & documents", "Quotes & billing", "Payment tracking", "Dashboard" ],
+				outcomes: [ "Fewer missed appointments", "Centralized, secure records", "Faster billing", "Fewer follow-up calls", "Clinical time preserved", "Clear view of the practice" ],
 				cta: "Talk about your practice",
 			},
 		],
