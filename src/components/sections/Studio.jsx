@@ -1,14 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useI18n } from "@/components/I18nProvider";
-import { founders, contactInfo } from "@/data/content";
-import BandHeader from "@/components/ui/BandHeader";
 import Reveal from "@/components/motion/Reveal";
 import Button from "@/components/ui/Button";
-import aboutImage from "@/assets/home-imgs/home-about.webp";
-import agencyImage from "@/assets/home-imgs/studio-team.webp";
 
 export default function Studio() {
 	const { t } = useI18n();
@@ -16,72 +11,24 @@ export default function Studio() {
 	const home = t.aboutHome;
 	const page = t.aboutPage;
 
-	const facts = [
-		[ intro.foundedBy, `${ founders[ 0 ].name } · ${ intro.founderStatus }` ],
-		[ page.hqLabel, contactInfo.locations.join( " · " ) ],
-		[ page.scopeLabel, page.scopeValue ],
-	];
-
-	const photos = [
-		{
-			src: aboutImage,
-			alt: intro.imageAlt,
-			caption: intro.imageCaption,
-		},
-		{
-			src: agencyImage,
-			alt: home.secondImageAlt,
-			caption: home.secondImageCaption,
-		},
-	];
-
 	return (
 		<section id="agence" className="section-y bg-page zellige-spot zellige-spot--mid-end zellige-spot--large">
 			<span id="skemalab" aria-hidden="true" className="block h-0" />
 
 			<div className="shell">
 				<Reveal>
-					<BandHeader
-						index="05"
-						label={ home.sectionLabel }
-						title={ home.title }
-						description={ home.p1 }
-					/>
-				</Reveal>
-
-				<Reveal delay={ 0.06 } className="mt-12 sm:mt-16">
-					<div className="grid grid-cols-1 gap-px border-y border-line bg-line min-[560px]:grid-cols-2">
-						{ photos.map( ( photo ) => (
-							<figure
-								key={ photo.caption }
-								className="photo-duotone relative m-0 aspect-[4/5] w-full sm:aspect-[4/3] lg:aspect-[16/9]"
-							>
-								<Image
-									src={ photo.src }
-									alt={ photo.alt }
-									fill
-									sizes="(max-width: 560px) 100vw, 50vw"
-									className="object-cover"
-								/>
-								<figcaption className="absolute bottom-0 start-0 z-10 border-t border-e border-[rgba(242,237,226,0.1)] bg-[#07110e]/75 backdrop-blur-md px-3.5 py-2">
-									<span className="label-mono text-cream/90 font-mono text-[11px]">
-										{ photo.caption }
-									</span>
-								</figcaption>
-							</figure>
-						) ) }
+					<div className="label-mono flex items-center gap-3 text-accent">
+						<span className="section-index" aria-hidden="true">05</span>
+						<span className="h-4 w-px bg-accent/50" aria-hidden="true" />
+						<span className="text-fg/75">{ home.sectionLabel }</span>
 					</div>
 				</Reveal>
 
-				<div className="mt-9 grid gap-12 sm:mt-16 min-[900px]:grid-cols-[1fr_0.9fr] min-[900px]:gap-16">
+				<div className="mt-9 grid items-start gap-10 sm:mt-12 min-[900px]:grid-cols-[1fr_0.9fr] min-[900px]:gap-16">
 					<div className="min-w-0">
-						<Reveal className="grid gap-5 sm:gap-8">
-							<p className="max-w-[52ch] text-[15px] leading-[1.7] text-muted">
-								{ home.p2 }
-							</p>
-							<p className="max-w-[52ch] text-[15px] leading-[1.7] text-muted">
-								{ intro.secondary }
-							</p>
+						<Reveal>
+							<h2 className="section-title max-w-[22ch] font-semibold text-fg">{ home.title }</h2>
+							<p className="mt-5 max-w-[52ch] text-[15px] leading-[1.7] text-muted">{ home.p1 }</p>
 						</Reveal>
 					</div>
 					<div className="min-w-0">
@@ -103,6 +50,11 @@ export default function Studio() {
 							</div>
 						</Reveal>
 					</div>
+				</div>
+
+				<div className="mt-10 grid gap-5 border-t border-line pt-6 text-[15px] leading-[1.7] text-muted min-[900px]:grid-cols-[1fr_0.9fr] min-[900px]:gap-16">
+					<p>{ home.p2 }</p>
+					<p>{ intro.secondary }</p>
 				</div>
 			</div>
 		</section>
