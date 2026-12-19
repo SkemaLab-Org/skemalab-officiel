@@ -48,12 +48,12 @@ export default function AboutPage() {
         {
           "@type": "Person",
           name: "Feissal Tarkaoui",
-          jobTitle: "Founder & Chief Executive Officer",
+          jobTitle: "Founder & Business Growth Strategist",
         },
         {
           "@type": "Person",
           name: "Marouan Khadiri",
-          jobTitle: "Chief Technology Officer",
+          jobTitle: "Co-Founder & CTO",
         },
         {
           "@type": "Person",

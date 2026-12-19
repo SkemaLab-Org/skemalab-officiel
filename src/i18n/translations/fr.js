@@ -508,7 +508,7 @@ export const fr = {
 			{
 				id: "feissal-tarkaoui",
 				name: "Feissal Tarkaoui",
-				role: "Fondateur & CEO",
+				role: "Founder & Business Growth Strategist",
 				title: "Chief Executive Officer & Stratégie Business",
 				bio: "Feissal pilote la stratégie et la croissance de Skemalab.",
 				quote:
@@ -526,7 +526,7 @@ export const fr = {
 			{
 				id: "marouan-khadiri",
 				name: "Marouan Khadiri",
-				role: "CTO",
+				role: "Co-Founder & CTO",
 				title: "Chief Technology Officer & Architecte Systèmes",
 				bio: "Marouan conçoit les architectures et automatisations de Skemalab.",
 				quote:

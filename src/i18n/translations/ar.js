@@ -509,7 +509,7 @@ export const ar = {
 			{
 				id: "feissal-tarkaoui",
 				name: "فيصل الشرقاوي",
-				role: "المؤسس والرئيس التنفيذي (CEO)",
+				role: "Founder & Business Growth Strategist",
 				title: "Chief Executive Officer & Stratégie Business",
 				bio: "يقود فيصل استراتيجية سكيما لاب ونمو أعمالها.",
 				quote:
@@ -527,7 +527,7 @@ export const ar = {
 			{
 				id: "marouan-khadiri",
 				name: "مروان الخضيري",
-				role: "المؤسس والمدير التقني (CTO)",
+				role: "Co-Founder & CTO",
 				title: "Chief Technology Officer & Architecte Systèmes",
 				bio: "يصمم مروان معماريات البرمجيات والأتمتة في سكيما لاب.",
 				quote:

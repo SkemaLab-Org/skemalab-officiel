@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import {
 	motion,
 	useReducedMotion,
@@ -12,7 +11,6 @@ import { ArrowUpRight } from "lucide-react";
 import { useI18n } from "@/components/I18nProvider";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Button from "@/components/ui/Button";
-import studioImage from "@/assets/home-imgs/studio-team.webp";
 
 function MilestoneCard( { milestone, index, total, progress } ) {
 	const above = index % 2 === 0;
@@ -147,32 +145,13 @@ export default function Timeline() {
 						title={ heading }
 						description={ copy.timelineDescription }
 					/>
-					<div className="mt-8 grid gap-5 border border-line bg-page p-4 sm:mt-10 sm:p-7 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-						<div
-							className="relative aspect-[16/8] overflow-hidden border border-accent/40 bg-deep shadow-[0_16px_40px_rgba(0,0,0,0.22)]"
-							style={ {
-								clipPath:
-									"polygon(0 0, 94% 0, 100% 14%, 100% 100%, 6% 100%, 0 86%)",
-							} }
-						>
-							<Image
-								src={ studioImage }
-								alt={ t.aboutHome.secondImageAlt }
-								fill
-								sizes="(max-width: 768px) 100vw, 34vw"
-								className="object-cover"
-							/>
-							<div
-								aria-hidden="true"
-								className="absolute inset-0 bg-[linear-gradient(135deg,rgba(58,217,191,0.16),transparent_52%),linear-gradient(to_top,rgba(7,17,14,0.82),transparent_72%)]"
-							/>
-						</div>
-						<div>
+					<div className="mt-8 border border-line bg-page p-6 sm:mt-10 sm:p-8 lg:p-10">
+						<div className="max-w-4xl border-s-2 border-accent/60 ps-5 sm:ps-7">
 							<p className="label-mono text-accent">{ copy.thesisEyebrow }</p>
-							<p className="mt-3 max-w-3xl text-sm leading-relaxed text-fg/85 sm:text-base">
+							<p className="mt-4 max-w-3xl font-display text-lg leading-relaxed text-fg sm:text-xl">
 								{ copy.thesisQuote }
 							</p>
-							<p className="mt-3 text-xs text-muted">{ copy.thesisAuthors }</p>
+							<p className="label-mono mt-5 text-muted">{ copy.thesisAuthors }</p>
 						</div>
 					</div>
 					<div className="mt-8 grid gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-5">
@@ -228,39 +207,11 @@ export default function Timeline() {
 						<p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
 							{ copy.timelineDescription }
 						</p>
-						<div
-							className="relative mt-6 aspect-[16/8] bg-accent/45 p-px shadow-[0_18px_48px_rgba(0,0,0,0.28)] sm:mt-8"
-							style={ {
-								clipPath:
-									"polygon(0 0, 94% 0, 100% 14%, 100% 100%, 6% 100%, 0 86%)",
-							} }
-						>
-							<div
-								className="relative h-full w-full overflow-hidden bg-deep"
-								style={ {
-									clipPath:
-										"polygon(0 0, 94% 0, 100% 14%, 100% 100%, 6% 100%, 0 86%)",
-								} }
-							>
-								<Image
-									src={ studioImage }
-									alt={ t.aboutHome.secondImageAlt }
-									fill
-									sizes="(max-width: 768px) 76vw, 39vw"
-									className="object-cover transition-transform duration-700 hover:scale-[1.04]"
-								/>
-								<div
-									aria-hidden="true"
-									className="absolute inset-0 bg-[linear-gradient(135deg,rgba(58,217,191,0.2),transparent_52%),linear-gradient(to_top,rgba(7,17,14,0.82),transparent_72%)]"
-								/>
-								<p className="label-mono absolute inset-x-5 bottom-5 text-cream/85">
-									SkemaLab · Essaouira
-								</p>
-							</div>
+						<div className="relative mt-6 border-s-2 border-accent/60 bg-page p-5 ps-5 sm:mt-8 sm:p-7 sm:ps-7">
+							<p className="label-mono text-accent">{ copy.thesisEyebrow }</p>
+							<p className="mt-3 max-w-xl font-display text-base leading-relaxed text-fg/90 sm:text-lg">{ copy.thesisQuote }</p>
+							<p className="label-mono mt-4 text-muted">{ copy.thesisAuthors }</p>
 						</div>
-						<p className="mt-4 line-clamp-2 max-w-xl text-xs leading-relaxed text-muted sm:text-sm">
-							{ copy.thesisQuote }
-						</p>
 						<Button
 							href="#fondateurs"
 							variant="outline"
@@ -308,32 +259,13 @@ export default function Timeline() {
 					title={ heading }
 					description={ copy.timelineDescription }
 				/>
-				<div className="mt-8 grid gap-5 border border-line bg-page p-4 sm:mt-10 sm:p-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-					<div
-						className="relative aspect-[16/10] overflow-hidden border border-accent/40 bg-deep shadow-[0_16px_40px_rgba(0,0,0,0.22)] sm:aspect-[16/9]"
-						style={ {
-							clipPath:
-								"polygon(0 0, 94% 0, 100% 14%, 100% 100%, 6% 100%, 0 86%)",
-						} }
-					>
-						<Image
-							src={ studioImage }
-							alt={ t.aboutHome.secondImageAlt }
-							fill
-							sizes="(max-width: 768px) 100vw, 34vw"
-							className="object-cover"
-						/>
-						<div
-							aria-hidden="true"
-							className="absolute inset-0 bg-[linear-gradient(135deg,rgba(58,217,191,0.16),transparent_52%),linear-gradient(to_top,rgba(7,17,14,0.82),transparent_72%)]"
-						/>
-					</div>
-					<div>
+				<div className="mt-8 border border-line bg-page p-5 sm:mt-10 sm:p-7">
+					<div className="max-w-4xl border-s-2 border-accent/60 ps-5 sm:ps-7">
 						<p className="label-mono text-accent">{ copy.thesisEyebrow }</p>
-						<p className="mt-3 text-sm leading-relaxed text-fg/85 sm:text-base">
+						<p className="mt-3 font-display text-base leading-relaxed text-fg/90 sm:text-lg">
 							{ copy.thesisQuote }
 						</p>
-						<p className="mt-3 text-xs text-muted">{ copy.thesisAuthors }</p>
+						<p className="label-mono mt-4 text-muted">{ copy.thesisAuthors }</p>
 					</div>
 				</div>
 				<ol className="mt-8 grid list-none gap-4 p-0 sm:grid-cols-2 sm:gap-5 xl:gap-6">
