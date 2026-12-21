@@ -101,6 +101,9 @@ export const metadata = {
 	verification: {
 		google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
 	},
+	other: {
+		"business-profile-verification": "Y3gK2jwGmIUNEklIf0NQ7TaMuJXQPZKakVlBMQ1qFRk",
+	},
 };
 
 export const viewport = {
